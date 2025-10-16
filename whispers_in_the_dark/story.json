@@ -1,0 +1,362 @@
+{
+  "start": "forest_entry",
+  "nodes": [
+    {
+      "id": "forest_entry",
+      "image": "assets/images/road_dusk.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "You wake to the stutter of insects and a thin fog pressed against the windshield like breath. The dashboard clock blinks 00:00. Your headlights cough and fail, leaving the forest to draw closer in one long inhale. Your phone, facedown on the passenger seat, glows with 3%—enough to promise help, not enough to deliver it.",
+      "choices": [
+        { "label": "Try the ignition again.", "next": "forest_dark" },
+        { "label": "Take your phone and use the flashlight.", "next": "fork" },
+        { "label": "Leave the road and enter the trees.", "next": "creek_path" }
+      ]
+    },
+    {
+      "id": "forest_dark",
+      "image": "assets/images/road_black.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "The key turns. For a heartbeat the engine snarls to life—then dies with a soft, apologetic sigh. In the sudden silence, something speaks your name from the back seat the way dust might speak if it remembered your shape. The mirror reflects only the smudged rear window and a darker patch of dark.",
+      "choices": [
+        { "label": "Follow the voice outside.", "next": "whisper_trees" },
+        { "label": "Stay in the car and call out, 'Who's there?'", "next": "whisper_inside" },
+        { "label": "Get out and walk toward the fork in the road.", "next": "fork" }
+      ]
+    },
+    {
+      "id": "fork",
+      "image": "assets/images/fork.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "Two paths split the brush. To the left, a tight corridor of branches knit together like fingers clasped in prayer. To the right, the fog thins and a faint light pulses as if the trees have arteries. The dirt remembers other feet; the mud does not say how long ago.",
+      "choices": [
+        { "label": "Head toward the faint light.", "next": "house_exterior" },
+        { "label": "Take the overgrown path into the brush.", "next": "whisper_trees" }
+      ]
+    },
+    {
+      "id": "creek_path",
+      "image": "assets/images/creek.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": "assets/audio/water_soft.wav",
+      "narrate": true,
+      "text": "Water gossips somewhere ahead, more felt in the air than heard. Mist thickens until your breath comes back to you in a colder shape. The creek is black glass, showing you as a smear of pale. In the reflection, something stands a step behind you—until you turn and the bank is empty, polite as a closed door.",
+      "choices": [
+        { "label": "Lean closer and follow the water upstream.", "next": "bad_end_creek" },
+        { "label": "Turn back to the road.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "whisper_trees",
+      "image": "assets/images/trees.jpg",
+      "music": "assets/audio/bg_low_drones.mp3",
+      "sfx": "assets/audio/leaves_whisper.wav",
+      "narrate": true,
+      "text": "The trees stand shoulder to shoulder, listening. A hush moves through the needles with the weight of a sentence that won’t be finished. When the whisper comes again it uses your mouth from a distance: the exact timbre of your apology from a year you refused to count.",
+      "choices": [
+        { "label": "Run. Just run.", "next": "clearing" },
+        { "label": "Whisper back, 'I hear you.'", "next": "echo_entity" }
+      ]
+    },
+    {
+      "id": "whisper_inside",
+      "image": "assets/images/car_interior.jpg",
+      "music": "assets/audio/bg_low_drones.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "Upholstery holds the seasons: rain, salt, sun on long drives. The back seat is neat, except for the impression of someone seated there seconds ago. Breath beads on the glass in a slow oval. You realize the fog is forming on the inside.",
+      "choices": [
+        { "label": "Turn around.", "next": "bad_end_car" },
+        { "label": "Flee the car and head for the fork.", "next": "fork" }
+      ]
+    },
+    {
+      "id": "clearing",
+      "image": "assets/images/clearing.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "A ring of grass gives way to a circle of churned mud, as if something heavy was dragged in careful arcs. The air here is colder. The fog hangs in ribbons, arranged by hands you cannot see. Your phone screen, dim as a dying star, picks out shallow grooves like handwriting.",
+      "choices": [
+        { "label": "Kneel and study the markings.", "next": "sigil_field" },
+        { "label": "Retreat to the road.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "sigil_field",
+      "image": "assets/images/sigil.jpg",
+      "music": "assets/audio/bg_low_drones.mp3",
+      "sfx": "assets/audio/low_throb.wav",
+      "narrate": true,
+      "text": "The grooves resolve into a circle made of smaller circles, each notched where a nail might rest. When you breathe, the mud breathes back—tiny bubbles like held laughter. Your name is scratched there, once, then crossed out, then written again in a child's hand.",
+      "choices": [
+        { "label": "Touch the symbol.", "next": "echo_entity" },
+        { "label": "Run toward the light beyond the trees.", "next": "house_exterior" }
+      ]
+    },
+    {
+      "id": "house_exterior",
+      "image": "assets/images/house_exterior.jpg",
+      "music": "assets/audio/bg_loop.mp3",
+      "sfx": "assets/audio/porch_creak.wav",
+      "narrate": true,
+      "text": "The farmhouse slumps like it’s listening through the floorboards. Porch boards complain under your weight, a tired, familiar sound. One window is lit from within by a light too steady to be a candle and too old to be a bulb. On the door, shallow scratches ladder the wood, a patient calendar no one kept.",
+      "choices": [
+        { "label": "Knock on the door.", "next": "foyer" },
+        { "label": "Circle around to the back.", "next": "backdoor_dark" },
+        { "label": "Peek through the lit window.", "next": "window_peek" }
+      ]
+    },
+    {
+      "id": "window_peek",
+      "image": "assets/images/window.jpg",
+      "music": "assets/audio/bg_low_drones.mp3",
+      "sfx": "assets/audio/window_tap.wav",
+      "narrate": true,
+      "text": "The glass shows a narrow room and the wrong angle of a chair. On the wall, portraits without faces have been carefully scratched blank, leaving clothing and hair intact, like decency performed for no one. Something moves where the hallway should be. It stops. It turns. The window cools beneath your breath.",
+      "choices": [
+        { "label": "Enter anyway.", "next": "foyer" },
+        { "label": "Back away and run to the clearing.", "next": "clearing" }
+      ]
+    },
+    {
+      "id": "backdoor_dark",
+      "image": "assets/images/backdoor.jpg",
+      "music": "assets/audio/bg_low_drones.mp3",
+      "sfx": "assets/audio/lock_try.wav",
+      "narrate": true,
+      "text": "Around back, the weeds are taller and the house leans closer. The door is locked, its handle colder than the air, as if it remembers snow no one else does. Something has clawed the paint in frantic parallel lines, each groove ending where fingers would.",
+      "choices": [
+        { "label": "Shoulder the door with all your weight.", "next": "cellar" },
+        { "label": "Return to the porch.", "next": "house_exterior" }
+      ]
+    },
+    {
+      "id": "foyer",
+      "image": "assets/images/foyer.jpg",
+      "music": "assets/audio/house_ambience.mp3",
+      "sfx": "assets/audio/door_creak.wav",
+      "narrate": true,
+      "text": "The foyer smells of wet wood and iron, as if the rain here happens indoors. Wallpaper peels in thin tongues. A grandfather clock at the end of the hall ticks every third second, refusing the others. The portraits from the window are here too, watched over by a chandelier that never learned your name.",
+      "choices": [
+        { "label": "Call out: 'Hello?'", "next": "bad_end_voice" },
+        { "label": "Search the room.", "next": "find_recorder" },
+        { "label": "Leave the house now.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "find_recorder",
+      "image": "assets/images/foyer_table.jpg",
+      "music": "assets/audio/house_ambience.mp3",
+      "sfx": "assets/audio/click_tape.wav",
+      "narrate": true,
+      "text": "On a side table sits a cracked plastic recorder, its buttons softened by use. A label on the side is almost worn away: 'For when you forget.' When you press PLAY, the tape whirs and your voice arrives through a snowstorm: '—don’t answer the phone this time.'",
+      "choices": [
+        { "label": "Pocket the recorder and go upstairs.", "next": "second_floor" },
+        { "label": "Smash the recorder and clear your head.", "next": "foyer" }
+      ]
+    },
+    {
+      "id": "second_floor",
+      "image": "assets/images/hall.jpg",
+      "music": "assets/audio/air_draft.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "The stairs announce each step as if filing a report. Upstairs, the hall is a throat of doors; from one, a thin light leaks under the frame like milk spilled years ago. The others keep their secrets behind swollen wood and paint the color of old teeth.",
+      "choices": [
+        { "label": "Enter the lit room.", "next": "mirror_room" },
+        { "label": "Try the other doors.", "next": "diary_room" },
+        { "label": "Panic and run back down, out into the trees.", "next": "forest_loop" }
+      ]
+    },
+    {
+      "id": "diary_room",
+      "image": "assets/images/bedroom.jpg",
+      "music": "assets/audio/air_draft.mp3",
+      "sfx": "assets/audio/page_turn.wav",
+      "narrate": true,
+      "text": "The room is small and careful. A bed is made, the sheet corners ironed into obedience. On the dresser, a diary lies open to a page that shouldn’t know you. The handwriting starts delicate and becomes something that forgot its hand.",
+      "choices": [
+        { "label": "Read the next entry.", "next": "bad_end_diary" },
+        { "label": "Take the diary and leave for the hall.", "next": "second_floor" }
+      ]
+    },
+    {
+      "id": "mirror_room",
+      "image": "assets/images/mirror_room.jpg",
+      "music": "assets/audio/air_draft.mp3",
+      "sfx": "assets/audio/mirror_hum.wav",
+      "narrate": true,
+      "text": "It is a room with too much mirror in it. Your reflection stands where you stand, but its breath fogs the glass when yours does not. The bulb in the ceiling hums a steady, surgical note. The air tastes metallic, like a coin you swallowed and can’t admit.",
+      "choices": [
+        { "label": "Touch the mirror.", "next": "echo_entity" },
+        { "label": "Step back into the hall.", "next": "second_floor" },
+        { "label": "Smash the mirror.", "next": "attic_door" }
+      ]
+    },
+    {
+      "id": "attic_door",
+      "image": "assets/images/attic_hatch.jpg",
+      "music": "assets/audio/air_draft.mp3",
+      "sfx": "assets/audio/ladder_drop.wav",
+      "narrate": true,
+      "text": "Behind the shattered glass, the wall gives way with a sound like a breath held too long. A narrow ladder unfolds from a hatch in the ceiling, shedding dust that tastes of rope and winters. Cold air pours down, deliberate and clean, as if the house kept a single good lung.",
+      "choices": [
+        { "label": "Climb into the attic.", "next": "attic" },
+        { "label": "Change your mind and leave the house.", "next": "forest_loop" }
+      ]
+    },
+    {
+      "id": "attic",
+      "image": "assets/images/attic.jpg",
+      "music": "assets/audio/attic_low.mp3",
+      "sfx": "assets/audio/candle_flicker.wav",
+      "narrate": true,
+      "text": "Candles gutter in a slow, breath-like rhythm, arranged in a perfect circle around a second mirror veiled in gauze. Beside it hangs a coil of rope so old it remembers wrists. The floor is dust except for two sets of prints—yours, and another set that stops inches from where you kneel.",
+      "choices": [
+        { "label": "Let the memory come. Remember why you came back.", "next": "true_end" },
+        { "label": "Blow out the candles.", "next": "consumed_end" }
+      ]
+    },
+    {
+      "id": "echo_entity",
+      "image": "assets/images/echo.jpg",
+      "music": "assets/audio/echo_theme.mp3",
+      "sfx": "assets/audio/heartbeat.wav",
+      "narrate": true,
+      "text": "It steps out of the fog in a body that borrows yours badly, as if memory was a costume that never fit. Its smile is your smile from a night you meant to forget. When it speaks, your own voice answers from two mouths. ‘You’re late,’ it says. ‘But we kept the lights on.’",
+      "choices": [
+        { "label": "Run.", "next": "bad_end_echo" },
+        { "label": "Whisper, 'Yes.'", "next": "consumed_end" }
+      ]
+    },
+    {
+      "id": "forest_loop",
+      "image": "assets/images/road_dawn.jpg",
+      "music": "assets/audio/bg_loop_soft.mp3",
+      "sfx": null,
+      "narrate": true,
+      "text": "Branches rewind around you in a way trees shouldn’t know. The house loosens its hold the way a hand lets a bird pretend to fly. You stumble back onto the road as a thread of pale light gathers between trunks. The car sits where you left it, patient as a dog that never learned your name.",
+      "choices": [
+        { "label": "Keep walking. Don’t look back.", "next": "neutral_end" },
+        { "label": "Turn around and return to the trees.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "cellar",
+      "image": "assets/images/cellar.jpg",
+      "music": "assets/audio/cellar_drip.mp3",
+      "sfx": "assets/audio/stairs_wood.wav",
+      "narrate": true,
+      "text": "The back door gives with a resigned cough, revealing steps that go down farther than a house this size can hold. The air is wet and mineral, like the taste after biting your lip too hard. Chains shift somewhere below in a rhythm that becomes a lullaby if you stand and listen long enough.",
+      "choices": [
+        { "label": "Descend into the dark.", "next": "bad_end_cellar" },
+        { "label": "Retreat to the porch while you still can.", "next": "house_exterior" }
+      ]
+    },
+    {
+      "id": "bad_end_creek",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_ice.mp3",
+      "sfx": "assets/audio/water_grab.wav",
+      "narrate": true,
+      "text": "The creek accepts your reflection first. Then it accepts your hand. Fingers colder than yours close gently around your wrist from under the surface, as if greeting a friend who is late but forgiven. When you pull back, the hand pulls too, patient and certain as the tide. The last thing you see is the sky folding into a smaller sky.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "bad_end_car",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_low.mp3",
+      "sfx": "assets/audio/breath_close.wav",
+      "narrate": true,
+      "text": "You turn and meet yourself at a distance of inches. Your outline is wrong, your eyes are kind. Cold presses your throat the way a mother presses a fevered brow. Outside, something knocks once on the hood, a courtesy before the dark moves to the driver’s seat.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "bad_end_voice",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_strings.mp3",
+      "sfx": "assets/audio/phone_ring.wav",
+      "narrate": true,
+      "text": "‘Hello?’ you call. The house answers with a phone you didn’t see before, ringing on a table that wasn’t there. When you lift the receiver, your own voice says, ‘Don’t—’ and then the line fills with the sound of your breath from somewhere else in the house. You hang up and the dial tone keeps going inside your chest.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "bad_end_diary",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_paper.mp3",
+      "sfx": "assets/audio/page_turn.wav",
+      "narrate": true,
+      "text": "You read: 'Tonight the visitor stood where I stand now.' The next line appears in fresh ink as you watch: 'They are reading this line.' The paper grows warmer under your hand, like skin. You look up to check the door and return to find the final sentence already written. It uses your handwriting to say goodbye.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "bad_end_cellar",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_chain.mp3",
+      "sfx": "assets/audio/door_slam.wav",
+      "narrate": true,
+      "text": "You count twelve steps and then another twelve in the same space. The door above slams with a relief that isn’t yours. Below, dirt shifts as if something is turning over in sleep. When the chain tightens around your ankle it does so gently, like a reminder you promised to remember.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "bad_end_echo",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_heartbeat.mp3",
+      "sfx": "assets/audio/footsteps_close.wav",
+      "narrate": true,
+      "text": "You run. The fog runs with you, hands outstretched. The thing in your shape does not hurry. It meets you the way a mirror meets a face—immediately, perfectly, with nowhere else to go. When it smiles, your jaw aches with the memory of practicing.",
+      "choices": [
+        { "label": "Try again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "neutral_end",
+      "image": "assets/images/road_dawn_clear.jpg",
+      "music": "assets/audio/end_neutral.mp3",
+      "sfx": "assets/audio/engine_start.wav",
+      "narrate": true,
+      "text": "Dawn unbuttons the forest one button at a time. Your car starts on the first turn like a loyal lie. In the rearview, the trees are ordinary and the house is only a story you told yourself to get home. Your hands on the wheel are steady. They are also not your hands.",
+      "choices": [
+        { "label": "Play again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "true_end",
+      "image": "assets/images/attic_sun.jpg",
+      "music": "assets/audio/end_true.mp3",
+      "sfx": "assets/audio/soft_exhale.wav",
+      "narrate": true,
+      "text": "You stop bracing and the memory arrives without breaking you. Night. Rain. A curve that would not forgive. The house is not a place but a patience, and it kept the light on because you asked it to. When you say the name you have avoided, the candles steady, and the mirror gives you only you. Outside, the fog thins like a hand making room.",
+      "choices": [
+        { "label": "Rest. Then begin again.", "next": "forest_entry" }
+      ]
+    },
+    {
+      "id": "consumed_end",
+      "image": "assets/images/blackout.jpg",
+      "music": "assets/audio/end_consumed.mp3",
+      "sfx": "assets/audio/candle_out.wav",
+      "narrate": true,
+      "text": "You blow and the candles sigh the room into a darker century. The house shivers with relief. The circle on the floor warms your knees. When the voices answer you this time, they do not whisper. They speak with your throat from the other side and teach it a word that means ‘stay’ in a language only the forest remembers.",
+      "choices": [
+        { "label": "The light returns to the road.", "next": "forest_entry" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+# Tools
+dist/
+build/
+*.spec
+# OS
+.DS_Store
+Thumbs.db
